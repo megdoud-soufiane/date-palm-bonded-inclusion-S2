@@ -1,0 +1,16 @@
+{
+  "O20_HOLE": {
+    "elements": 117376,
+    "gauss_points_per_element": 8,
+    "min_determinant_mm3": 0.004272558057397743,
+    "max_determinant_mm3": 0.1376584866562509,
+    "nonpositive_gauss_points": 0
+  },
+  "O20_PLUG": {
+    "elements": 160384,
+    "gauss_points_per_element": 8,
+    "min_determinant_mm3": 0.0011334456543414485,
+    "max_determinant_mm3": 0.1376584866562509,
+    "nonpositive_gauss_points": 0
+  }
+}

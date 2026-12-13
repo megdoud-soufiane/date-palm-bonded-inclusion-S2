@@ -1,0 +1,230 @@
+{
+  "hole_base": {
+    "0.0": {
+      "fit_farfield": 0.0030613337206144343,
+      "fit_edge": 0.009326289235644247,
+      "fit_K": 3.046479112304158,
+      "nominal_K": 3.0601886554457685,
+      "fit_residual_rms_microstrain": 57.21212323040988,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 0.0
+    },
+    "0.5": {
+      "fit_farfield": 0.0030614416185207756,
+      "fit_edge": 0.009336125423043982,
+      "fit_K": 3.049584668400439,
+      "nominal_K": 3.0634161544363065,
+      "fit_residual_rms_microstrain": 57.19888530960669,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 0.5
+    },
+    "1.3": {
+      "fit_farfield": 0.0030621162769497302,
+      "fit_edge": 0.009394925966052917,
+      "fit_K": 3.0681153543298807,
+      "nominal_K": 3.082710082611113,
+      "fit_residual_rms_microstrain": 57.29397552509718,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 1.3
+    }
+  },
+  "plug_base": {
+    "0.0": {
+      "fit_farfield": 0.0030507686530451615,
+      "fit_edge": 0.0071469566185812265,
+      "fit_K": 2.3426740704993825,
+      "nominal_K": 2.345095140471965,
+      "fit_residual_rms_microstrain": 38.55091759232883,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 0.0
+    },
+    "0.5": {
+      "fit_farfield": 0.0030508123181466978,
+      "fit_edge": 0.007153001982350087,
+      "fit_K": 2.344622099433301,
+      "nominal_K": 2.347078775458622,
+      "fit_residual_rms_microstrain": 38.54353353193569,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 0.5
+    },
+    "1.3": {
+      "fit_farfield": 0.0030513573307797593,
+      "fit_edge": 0.007192336829236,
+      "fit_K": 2.3570942533295614,
+      "nominal_K": 2.3599855220930626,
+      "fit_residual_rms_microstrain": 38.6578432521697,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 1.3
+    }
+  },
+  "hole_fine": {
+    "0.0": {
+      "fit_farfield": 0.0030572465510448825,
+      "fit_edge": 0.009317622801513688,
+      "fit_K": 3.047717168355029,
+      "nominal_K": 3.0573449817466787,
+      "fit_residual_rms_microstrain": 56.57335259421181,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 0.0
+    },
+    "0.5": {
+      "fit_farfield": 0.003057646100340452,
+      "fit_edge": 0.009330875694303194,
+      "fit_K": 3.0516532613974694,
+      "nominal_K": 3.0616935871932354,
+      "fit_residual_rms_microstrain": 56.68020044958875,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 0.5
+    },
+    "1.3": {
+      "fit_farfield": 0.0030590178611759025,
+      "fit_edge": 0.009397503956555099,
+      "fit_K": 3.072065735811902,
+      "nominal_K": 3.0835559857446415,
+      "fit_residual_rms_microstrain": 57.01855004306401,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 1.3
+    }
+  },
+  "plug_fine": {
+    "0.0": {
+      "fit_farfield": 0.0030488017199291166,
+      "fit_edge": 0.00714851246777915,
+      "fit_K": 2.344695760649646,
+      "nominal_K": 2.3456056534900336,
+      "fit_residual_rms_microstrain": 38.338597474600206,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 0.0
+    },
+    "0.5": {
+      "fit_farfield": 0.0030489506510496985,
+      "fit_edge": 0.0071558957361530515,
+      "fit_K": 2.3470028069130624,
+      "nominal_K": 2.34802828842522,
+      "fit_residual_rms_microstrain": 38.36728703935582,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 0.5
+    },
+    "1.3": {
+      "fit_farfield": 0.0030496703335148407,
+      "fit_edge": 0.00719726574887603,
+      "fit_K": 2.360014349675939,
+      "nominal_K": 2.3616028238499474,
+      "fit_residual_rms_microstrain": 38.53173280300122,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 1.3
+    }
+  },
+  "hole_n32z14": {
+    "0.0": {
+      "fit_farfield": 0.0030560282623454493,
+      "fit_edge": 0.00931725562718319,
+      "fit_K": 3.0488119962713816,
+      "nominal_K": 3.0572245026694844,
+      "fit_residual_rms_microstrain": 56.43680980403234,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 0.0
+    },
+    "0.5": {
+      "fit_farfield": 0.0030563355295378887,
+      "fit_edge": 0.009329553915206621,
+      "fit_K": 3.052529352566611,
+      "nominal_K": 3.0612598784271725,
+      "fit_residual_rms_microstrain": 56.506296738276355,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 0.5
+    },
+    "1.3": {
+      "fit_farfield": 0.0030578894741938485,
+      "fit_edge": 0.009398137989006631,
+      "fit_K": 3.073406697109045,
+      "nominal_K": 3.083764027642801,
+      "fit_residual_rms_microstrain": 56.90740956669358,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 1.3
+    }
+  },
+  "plug_n32z14": {
+    "0.0": {
+      "fit_farfield": 0.0030481833301514655,
+      "fit_edge": 0.007150062988481398,
+      "fit_K": 2.3456801032128562,
+      "nominal_K": 2.3461144180954587,
+      "fit_residual_rms_microstrain": 38.28743634804706,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 0.0
+    },
+    "0.5": {
+      "fit_farfield": 0.0030483610666360078,
+      "fit_edge": 0.00715785440460813,
+      "fit_K": 2.348099273065155,
+      "nominal_K": 2.3486709765120426,
+      "fit_residual_rms_microstrain": 38.324469901933995,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 0.5
+    },
+    "1.3": {
+      "fit_farfield": 0.003049144148514882,
+      "fit_edge": 0.007199990726671747,
+      "fit_K": 2.3613152989761335,
+      "nominal_K": 2.3624969571891667,
+      "fit_residual_rms_microstrain": 38.50711546622409,
+      "sample_range_mm": [
+        10.65,
+        49.0
+      ],
+      "window_mm": 1.3
+    }
+  }
+}

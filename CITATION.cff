@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this release when using the archived data or scripts."
+type: software
+title: "Supplementary Software S2. Stress post-processing and planar benchmark for drilled date palm fibre/epoxy plates, including the Olsson comparison"
+version: "2"
+authors:
+  - family-names: "Megdoud"
+    given-names: "Soufiane"
+  - family-names: "Aribi"
+    given-names: "Chouaib"
+  - family-names: "Rechak"
+    given-names: "Said"

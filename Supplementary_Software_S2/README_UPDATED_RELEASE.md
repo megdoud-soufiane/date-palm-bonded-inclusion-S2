@@ -1,0 +1,3 @@
+# Supplementary Software S2 — updated release with Olsson benchmark
+
+The original S2 files remain unchanged. Its README describes the date palm inclusion work and its original release. The Olsson_benchmark directory is an additional package for the comparison added to the later manuscript. See Olsson_benchmark/README.md for the six surface data files, analytical and fitting calculations, six Abaqus input files, provenance, assumptions and reproducibility limits. The Olsson study is a carbon/epoxy benchmark and does not directly validate the date palm material. Original experimental DIC fields and Abaqus output databases are not included. The benchmark figure is included as an image; an independent figure-generation script is not included.

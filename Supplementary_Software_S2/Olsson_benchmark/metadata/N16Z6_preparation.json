@@ -1,0 +1,45 @@
+{
+  "geometry_mm": {
+    "L_free": 200,
+    "W": 99.4,
+    "thickness": 3.05,
+    "D": 20
+  },
+  "nominal_stress_MPa": 160.0,
+  "ideal_bond": "shared nodes",
+  "isotropic_host_assumption": "E=52500 MPa, nu=0.31; G=20038.17 MPa (not nominal published 20700 MPa)",
+  "plug_assumption": "E=7400 MPa, nu=0.41, secant compression data transferred to tensile analysis",
+  "surface_extraction": "E integration point; postprocess coordinates on upper and lower surfaces with explicit extrapolation or integration-point locations; U for displacement and averaging",
+  "min_planar_corner_deg": 45.0,
+  "max_planar_corner_deg": 135.0,
+  "models": [
+    {
+      "name": "O20_HOLE",
+      "nodes": 32928,
+      "elements": 27264,
+      "host_elements": 27264,
+      "plug_elements": 0,
+      "right_resultant_N": 48507.200000000004,
+      "constraints_nodes": [
+        15002,
+        18788,
+        15058
+      ],
+      "sha256": "8a73ca4a3bbbd6b8a2703f873c2752063c9b9eff82fa6361aa64bb94072ac3e0"
+    },
+    {
+      "name": "O20_PLUG",
+      "nodes": 38087,
+      "elements": 31872,
+      "host_elements": 27264,
+      "plug_elements": 4608,
+      "right_resultant_N": 48507.200000000004,
+      "constraints_nodes": [
+        17950,
+        21736,
+        18006
+      ],
+      "sha256": "1bc830106678d41dea43212feeb343a9388423c0dffe501f3d83621354b1122d"
+    }
+  ]
+}

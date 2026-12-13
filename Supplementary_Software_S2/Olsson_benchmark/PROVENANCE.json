@@ -1,0 +1,164 @@
+[
+  {
+    "file": "analytical/calculate.py",
+    "bytes": 2110,
+    "sha256": "a03e41644a64bf5bb3f220d7ddcedc17bd798802c1a66e7a6a088738d47a8f7f",
+    "source_record": "outputs/Olsson_Analytical_20261205/calculate.py"
+  },
+  {
+    "file": "analytical/results.csv",
+    "bytes": 1752,
+    "sha256": "3a096d1aa6878d3326ca79aa58b14b17216ad21203f647f8528940609e763add",
+    "source_record": "outputs/Olsson_Analytical_20261205/results.csv"
+  },
+  {
+    "file": "matching/match_measurement.py",
+    "bytes": 1716,
+    "sha256": "9a39a29c78ae65c857984c55b9eaf31bace452b14654fb3b8272928a4f7e4b21",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/match_measurement.py"
+  },
+  {
+    "file": "matching/hole_surface.csv",
+    "bytes": 8599,
+    "sha256": "8cf4386875f42966be4ec6205853a8aae014886ed0a1087d1f7b15ee6e2ae9fa",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/hole_surface.csv"
+  },
+  {
+    "file": "matching/plug_surface.csv",
+    "bytes": 8653,
+    "sha256": "684ca7a42296f488cfad529170e63b6bd2635560f1321527c5bad84346c47fbb",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/plug_surface.csv"
+  },
+  {
+    "file": "matching/refined/HOLE_FINE_surface.csv",
+    "bytes": 10570,
+    "sha256": "4c8b490835ea647504d1ddf760b9caa97c3829c5ab613a61efea52a26c182f42",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/refined/HOLE_FINE_surface.csv"
+  },
+  {
+    "file": "matching/refined/PLUG_FINE_surface.csv",
+    "bytes": 10617,
+    "sha256": "d1064b9bb22b855e953af6bfc8476fae6c8720ff6158b04c7082dd97df4b45c0",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/refined/PLUG_FINE_surface.csv"
+  },
+  {
+    "file": "matching/N32Z14/HOLE_N32Z14_SOLVE_surface.csv",
+    "bytes": 11777,
+    "sha256": "e99a88e9e781f1c6867b7d90222331cb75cbb05b5c6f31d57286b865006e632c",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/N32Z14/HOLE_N32Z14_SOLVE_surface.csv"
+  },
+  {
+    "file": "matching/N32Z14/PLUG_N32Z14_SOLVE_surface.csv",
+    "bytes": 11795,
+    "sha256": "b084c7d749bb65ac5e3188e73463a2b2c0c2ef7277fa122ea91b38fca7d94255",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/N32Z14/PLUG_N32Z14_SOLVE_surface.csv"
+  },
+  {
+    "file": "matching/N32Z14/measurement_matching_three_meshes.json",
+    "bytes": 6154,
+    "sha256": "3c4ab68b81d483799b6b6ef9d2c4829b074b53cbd3b5d7d0df134ce0f5129744",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/N32Z14/measurement_matching_three_meshes.json"
+  },
+  {
+    "file": "metadata/N16Z6_preparation.json",
+    "bytes": 1397,
+    "sha256": "6bdab9a101a4b5f94382aa4f8f6c2005d6641c6cdf9c4f70a2995f3582cac188",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/preparation.json"
+  },
+  {
+    "file": "metadata/N24Z10_preparation.json",
+    "bytes": 1411,
+    "sha256": "5558b90e751304e4fbb945a51d9d2f4328aae147b5a3d236f5f7d06585318e0c",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/refined/preparation.json"
+  },
+  {
+    "file": "metadata/N32Z14_preparation.json",
+    "bytes": 1395,
+    "sha256": "a947d155aabc2981c5704c88c13f5ba968bf142ebb03ab8a3f4b7a0a12c17d34",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/N32Z14/preparation.json"
+  },
+  {
+    "file": "metadata/N16Z6_HOLE_balance.json",
+    "bytes": 414,
+    "sha256": "c66a5eaccc91eb67bce4be01325e733696c8ba72ad7fcad3eee83d14232055c6",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/O20_HOLE_SOLVE_balance.json"
+  },
+  {
+    "file": "metadata/N16Z6_PLUG_balance.json",
+    "bytes": 414,
+    "sha256": "e0b9933b98017c7ce6c361fd594a0268c3d05df27f9035b4824461c463e1e2bb",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/O20_PLUG_SOLVE_balance.json"
+  },
+  {
+    "file": "metadata/N24Z10_HOLE_balance.json",
+    "bytes": 417,
+    "sha256": "ed2b74b569c489967e8015d696ab1ad1f81b9175cbede152e0040968dc1b4b17",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/refined/HOLE_FINE_balance.json"
+  },
+  {
+    "file": "metadata/N24Z10_PLUG_balance.json",
+    "bytes": 417,
+    "sha256": "0875b1d220a8f115116be982bfc357fd7d018d40d3d9a183d1fcad2b3d0335c1",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/refined/PLUG_FINE_balance.json"
+  },
+  {
+    "file": "metadata/N32Z14_HOLE_balance.json",
+    "bytes": 416,
+    "sha256": "0e64e75655bddea12284d936f2e3193ff26e29e4ed79869c9e546fe5304af0e4",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/N32Z14/HOLE_N32Z14_SOLVE_balance.json"
+  },
+  {
+    "file": "metadata/N32Z14_PLUG_balance.json",
+    "bytes": 417,
+    "sha256": "817070afc18c4612cbed0d616372bf95c13cc90e5dd3649fa94cc339c67d14fd",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/N32Z14/PLUG_N32Z14_SOLVE_balance.json"
+  },
+  {
+    "file": "metadata/N32Z14_jacobian_quality.json",
+    "bytes": 438,
+    "sha256": "4929e06fa2e0236903d2f6c573853537ee8b91ad77196afa064cee19368f2b48",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/N32Z14/jacobian_quality.json"
+  },
+  {
+    "file": "models/N16Z6/O20_HOLE.inp",
+    "bytes": 2891448,
+    "sha256": "8a73ca4a3bbbd6b8a2703f873c2752063c9b9eff82fa6361aa64bb94072ac3e0",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/O20_HOLE.inp"
+  },
+  {
+    "file": "models/N16Z6/O20_PLUG.inp",
+    "bytes": 3411009,
+    "sha256": "1bc830106678d41dea43212feeb343a9388423c0dffe501f3d83621354b1122d",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/O20_PLUG.inp"
+  },
+  {
+    "file": "models/N24Z10/O20_HOLE.inp",
+    "bytes": 6491808,
+    "sha256": "e0055538c3017a06f5c0e09260a71a50c50c50f77f53462c597ec74a8b3a9838",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/refined/O20_HOLE.inp"
+  },
+  {
+    "file": "models/N24Z10/O20_PLUG.inp",
+    "bytes": 8371248,
+    "sha256": "77b730f75038393aa56ceb16c36567bee9a7c51a436411418ef78be10f5328c8",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/refined/O20_PLUG.inp"
+  },
+  {
+    "file": "models/N32Z14/O20_HOLE.inp",
+    "bytes": 12867793,
+    "sha256": "adfa2d70bc507e5afc1fa5b02760cf15d8c0b2fa689acb5172193495a058e0c9",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/N32Z14/O20_HOLE.inp"
+  },
+  {
+    "file": "models/N32Z14/O20_PLUG.inp",
+    "bytes": 18137738,
+    "sha256": "0f73373b606a4968403807988fe635996bb4a537adef79e939d36c8e5026366a",
+    "source_record": "outputs/Olsson_20mm_Datacheck_20261205/N32Z14/O20_PLUG.inp"
+  },
+  {
+    "file": "figure/olsson-validation.png",
+    "bytes": 83684,
+    "sha256": "5043b452f7465ef201c666954d9d86fd2a9b1810aa6876d0ca14ab0735c12336",
+    "source_record": "outputs/Date_Palm_Inclusion_v19_Data_Availability/latex/olsson-validation.png"
+  }
+]

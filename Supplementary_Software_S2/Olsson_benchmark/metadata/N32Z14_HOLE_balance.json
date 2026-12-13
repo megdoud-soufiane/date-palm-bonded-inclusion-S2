@@ -1,0 +1,15 @@
+{
+  "sum_support_reactions_N": [
+    4.586526358707488e-08, 
+    -6.232083515911313e-09, 
+    1.5211337522913482e-08
+  ], 
+  "section_force_N": 48507.19939423059, 
+  "section_elements": 1008, 
+  "section_relative_error_percent": -1.2488236889041104e-06, 
+  "section_x_max_mm": 61.0, 
+  "section_x_min_mm": 58.0, 
+  "expected_applied_N": 48507.2, 
+  "area_mm2": 303.1699962615967, 
+  "frame_time": 1.0
+}
